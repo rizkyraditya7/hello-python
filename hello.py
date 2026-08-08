@@ -1,0 +1,10 @@
+nama = input("Siapa nama kamu? ")
+umur = input("Umur kamu berapa? ")
+jurusan = input("jurusan apa yang kamu ambil? ")
+
+print("\n=== PROFIL ===")
+print("Nama   : " + nama)
+print("Umur   : " + umur)
+print("Jurusan: " + jurusan)
+print("semangat kuliah brooo! ")
+print("radit sayang mama papa!")
